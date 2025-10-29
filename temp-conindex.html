@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temp Converter</title>
+    <link rel="stylesheet" href="tem-conindex.css">
+</head>
+<body>
+    <div class="box">
+        <h2>Convert to Celsius</h2>
+        <input type="number" id="fahrenheit" placeholder="°F">
+        <button onclick="toCelsius()">Convert</button>
+        <p id="resultC">0°C</p>
+        <button id="clearBtn">Clear</button>
+        <p id="result"></p>
+    </div>
+
+    <div class="box" style="background: linear-gradient(135deg, #00ccff, #66ffff);">
+        <h2>Convert to Fahrenheit</h2>
+        <input type="number" id="celsius" placeholder="°C">
+        <button onclick="toFahrenheit()">Convert</button>
+        <p id="resultF">0°F</p>
+        <button id="clearBtnCel">Clear</button>
+        <p id="result"></p>
+    </div>
+
+    <script src="temp-conindex.js"></script>
+</body>
+</html>
